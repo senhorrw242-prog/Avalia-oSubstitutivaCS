@@ -1,0 +1,26 @@
+
+### Cadastrar
+POST http://localhost:5102/api/imc/cadastrar
+Content-Type: application/json
+
+{
+    "Nome": "Kleber",
+    "Altura": 1.40,
+    "Peso": 70.5
+}  
+
+### Listar pessoas
+GET http://localhost:5102/api/imc/listar
+
+### Listar determinada classificação
+GET http://localhost:5102/api/imc/listarporstatus/Normal
+
+
+### Alterar por Id
+PUT http://localhost:5102/api/imc/alterar/2
+Content-Type: application/json
+
+{
+    "Altura": 1.90,
+    "Peso": 67.4
+}
